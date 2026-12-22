@@ -1,3 +1,7 @@
 # pixi environments
 .pixi/*
 !.pixi/config.toml
+
+# OS / Jupyter
+.DS_Store
+.ipynb_checkpoints/
