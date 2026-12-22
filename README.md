@@ -1,3 +1,13 @@
+## Run
+
+```bash
+pip install -r requirements.txt
+./run_pipeline.sh
+```
+
+Steps (in `simulation/`): `generate_data.py` -> `classifier.py` -> `experiments.py` -> `input_data.ipynb`, `experiment_plots.ipynb`.
+All settings are in `simulation/constants.py`.
+
 Sources of information:
 
 Data Generation:
@@ -13,4 +23,4 @@ TODOs:
 
 Notes from Jess:
  - I use the pixi enviornemnt manager but feel free to use whatever, just make a comment if you use a specific version of a package or anything
- - [AMS-553-Simulation-and-Modeling/random_variate_generator.py](AMS-553-Simulation-and-Modeling/random_variate_generator.py) has a bunch of random variable generation 
+ - [simulation/random_variate_generator.py](simulation/random_variate_generator.py) has a bunch of random variable generation 

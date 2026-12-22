@@ -38,14 +38,3 @@ def get_num_days_in_month(month: int) -> int:
         return 28  # Ignoring leap years for simplicity
     else:
         raise ValueError("Invalid month")
-
-# TODO: Change this to the method that we learned in class
-def normal_variables(generator, mean = 0.0, stddev = 1.0, count = 1, lower = -np.inf, upper = np.inf) -> list:
-    variables = []
-    for _ in range(count):
-        while True:
-            value = generator.normal(mean, stddev)
-            if lower <= value <= upper:
-                variables.append(value)
-                break
-    return variables
